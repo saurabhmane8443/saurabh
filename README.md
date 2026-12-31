@@ -1,13 +1,8 @@
-# saurabh
-Aspiring Software Engineer and AI/ML Enthusiast passionate about building innovative solutions through technology. Currently developing my skills in Python, Java, Web Development, and Machine Learning. I enjoy learning new technologies, working on real-world projects, and solving problems through programming.
-
  Hi, I'm Saurabh Mane
-
  Aspiring Software Engineer | AI/ML Enthusiast
 
-Welcome to my GitHub profile!
-
-I am passionate about programming, software development, and Artificial Intelligence. I enjoy building projects, solving problems, and learning new technologies.
+ Welcome to my GitHub profile!
+ I am passionate about programming, software development, and Artificial Intelligence. I enjoy building projects, solving problems, and learning new technologies.
 
  About Me
 - Aspiring Software Engineer
@@ -40,3 +35,5 @@ I am passionate about programming, software development, and Artificial Intellig
 - Email: Saurabhmane412@gmail.com
 
  Thanks for visiting my profile!
+
+
